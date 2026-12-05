@@ -6,7 +6,7 @@
 
 **GitHub Repository Link:** https://github.com/TwinkleGhodki/yubi-challenge-twinkle
 
-**Target Commit Hash:** 526b3fe5aceae34ef64767c4151ea232c4ac35f4
+**Target Commit Hash:** fef0ab9c33ef0acc2f9be8ff46e511bba34fb49a
 
 ## 1. Problem Definition
 Audit 100,000 daily voice-agent calls for policy and safety breaches, without silently passing unreadable input or losing evidence.

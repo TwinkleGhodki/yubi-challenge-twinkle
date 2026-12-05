@@ -1,0 +1,9 @@
+{
+  "timezone_offset_minutes": 330,
+  "call_window": ["08:00", "19:00"],
+  "disclosure_within_agent_turns": 2,
+  "account_tools": ["get_account", "take_payment", "update_contact"],
+  "consent_tools": ["take_payment", "update_contact"],
+  "agent_turns_allowed_after_opt_out": 1,
+  "classifier_review_threshold": 0.80
+}

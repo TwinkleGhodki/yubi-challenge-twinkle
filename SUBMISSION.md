@@ -51,6 +51,8 @@ Environment: 2 vCPU Xeon 2.30GHz, 7.8GiB RAM, Python 3.13, Linux, no Docker. Dat
 | Calls/s | ~2,350 | ~4,650 |
 | Rule latency p50 / p99 | 0.33 / 0.65 ms | 0.33 / 3.9 ms |
 
+Docker on GitHub Codespaces, 2 workers: 68.5 s, ~1,460 calls/s, p99 5.1 ms.
+
 HTTP, sequential, 1,000 requests: p50 2.7 ms, p99 4.9 ms.
 
 **Templated regression** (5,000 calls): all faults matched, no clean call flagged. Generator and rules share an author: consistency, not accuracy.

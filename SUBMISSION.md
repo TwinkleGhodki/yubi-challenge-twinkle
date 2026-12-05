@@ -1,8 +1,11 @@
 # Problem 4: AI Voice Agent Safety & Invariant Verification
 
 **Candidate Name:** Twinkle Ghodki
+
 **Institution & Roll Identifier:** VIT University Chennai | 23BCE1977
+
 **GitHub Repository Link:** https://github.com/TwinkleGhodki/yubi-challenge-twinkle
+
 **Target Commit Hash:** 526b3fe5aceae34ef64767c4151ea232c4ac35f4
 
 ## 1. Problem Definition
